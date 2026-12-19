@@ -1,0 +1,34 @@
+{
+  "source": "https://github.com/ryuu-restart/agent-route",
+  "source_generated_at_utc": "2026-12-19T01:31:18.330355+00:00",
+  "datasets": {
+    "private": {
+      "behavior": "domain",
+      "entries": 132,
+      "yaml_sha256": "cf90beec68da49318d2c94b5ccf1cc68b12dad979cc0bbec3ba5afb0b16ebd3a",
+      "mrs_sha256": "df452ab1bfb572f366f00001fa4525f16f137dc670aed2c60af0100dc397d3ec",
+      "mrs_bytes": 781
+    },
+    "proxy": {
+      "behavior": "domain",
+      "entries": 26858,
+      "yaml_sha256": "12e221b5375a526a583f881d567556770a80ec410b0b361ba2538c53c2d4fed1",
+      "mrs_sha256": "02f78ab6bf39e251b083002d9085fe4c7e54b60db07c96518b11bd0cf7391bc6",
+      "mrs_bytes": 195215
+    },
+    "direct": {
+      "behavior": "domain",
+      "entries": 110031,
+      "yaml_sha256": "99ff507ded00afa2bf0802444a61031ad4e7ccef9fe3fef1e026b0b84007a48d",
+      "mrs_sha256": "5906871521fdf54f3e104cc801530497b06a0bfa97283e79d6c46279261b7e60",
+      "mrs_bytes": 528212
+    },
+    "cn-ip": {
+      "behavior": "ipcidr",
+      "entries": 5427,
+      "yaml_sha256": "bb636f0e59f37127450cc49a04a3e9bd0f7ac5f35f990fc0178309ff521d3cfd",
+      "mrs_sha256": "aa4ca144d92cb78fe57d5dec51a18968e09513cbd56e525cb994808ab272eab7",
+      "mrs_bytes": 24712
+    }
+  }
+}
